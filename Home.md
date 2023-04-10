@@ -2,7 +2,7 @@
 
 ## What is this?
 
-This wiki is a supplement to the `readme.md` file. The `readme.md` file provides a short discription of this repository; however, the wiki provides more information.
+This wiki is a supplement to the `readme.md` file. The `readme.md` file provides a short description of this repository; however, the wiki provides more information.
 
 ## What is this repository?
 
